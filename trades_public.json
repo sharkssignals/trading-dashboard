@@ -7968,5 +7968,24 @@
     "closed_at": "2026-12-03T09:39:29+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0
+  },
+  "12616": {
+    "coin": "ETC",
+    "direction": "LONG",
+    "entry_price": 5.66,
+    "take_profits": [
+      6.37
+    ],
+    "stop_loss": 5.17,
+    "leverage": 10,
+    "status": "SL",
+    "tps_hit": [],
+    "pnl_pct": -86.5724,
+    "source_msg_id": 12616,
+    "forwarded_msg_id": 2455,
+    "opened_at": "2026-11-29T13:05:28.346454+00:00",
+    "closed_at": "2026-12-03T09:40:27+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
   }
 }
