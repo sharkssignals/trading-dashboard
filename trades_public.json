@@ -7969,6 +7969,25 @@
     "entry_high": 0.0,
     "entry_low": 0.0
   },
+  "12608": {
+    "coin": "ONT",
+    "direction": "LONG",
+    "entry_price": 0.03505,
+    "take_profits": [
+      0.03768
+    ],
+    "stop_loss": 0.03146,
+    "leverage": 10,
+    "status": "SL",
+    "tps_hit": [],
+    "pnl_pct": -102.4251,
+    "source_msg_id": 12608,
+    "forwarded_msg_id": 2444,
+    "opened_at": "2026-11-26T18:10:08.561251+00:00",
+    "closed_at": "2026-12-03T09:55:02+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
+  },
   "12614": {
     "coin": "SEI",
     "direction": "LONG",
