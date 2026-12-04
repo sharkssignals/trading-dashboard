@@ -6954,6 +6954,27 @@
     "entry_high": 0.0,
     "entry_low": 0.0
   },
+  "12447": {
+    "coin": "ZRX",
+    "direction": "LONG",
+    "entry_price": 0.11073,
+    "take_profits": [
+      0.11848
+    ],
+    "stop_loss": 0.10583,
+    "leverage": 10,
+    "status": "CLOSED",
+    "tps_hit": [
+      3
+    ],
+    "pnl_pct": 162.5344,
+    "source_msg_id": 12447,
+    "forwarded_msg_id": 2211,
+    "opened_at": "2026-10-29T13:30:39.736858+00:00",
+    "closed_at": "2026-12-04T23:07:55+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
+  },
   "12449": {
     "coin": "OP",
     "direction": "LONG",
@@ -7985,6 +8006,25 @@
     "forwarded_msg_id": 2427,
     "opened_at": "2026-11-25T17:11:48.397877+00:00",
     "closed_at": "2026-11-26T02:05:44.495422+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
+  },
+  "12598": {
+    "coin": "CHR",
+    "direction": "LONG",
+    "entry_price": 0.0124,
+    "take_profits": [
+      0.01463
+    ],
+    "stop_loss": 0.00971,
+    "leverage": 10,
+    "status": "SL",
+    "tps_hit": [],
+    "pnl_pct": -216.9355,
+    "source_msg_id": 12598,
+    "forwarded_msg_id": 2430,
+    "opened_at": "2026-11-25T17:16:52.359299+00:00",
+    "closed_at": "2026-12-04T23:09:55+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0
   },
