@@ -8063,5 +8063,26 @@
     "closed_at": "2026-12-03T09:55:02+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0
+  },
+  "12623": {
+    "coin": "BCH",
+    "direction": "LONG",
+    "entry_price": 209.3,
+    "take_profits": [
+      231.7
+    ],
+    "stop_loss": 187.5,
+    "leverage": 10,
+    "status": "CLOSED",
+    "tps_hit": [
+      3
+    ],
+    "pnl_pct": 25.641,
+    "source_msg_id": 12623,
+    "forwarded_msg_id": 2466,
+    "opened_at": "2026-11-30T14:51:04.685426+00:00",
+    "closed_at": "2026-11-25T17:18:47+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
   }
 }
