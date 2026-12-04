@@ -7756,6 +7756,25 @@
     "entry_high": 0.0,
     "entry_low": 0.0
   },
+  "12568": {
+    "coin": "ZRX",
+    "direction": "SHORT",
+    "entry_price": 0.07262,
+    "take_profits": [
+      0.0608
+    ],
+    "stop_loss": 0.08492,
+    "leverage": 10,
+    "status": "CLOSED",
+    "tps_hit": [],
+    "pnl_pct": 162.5344,
+    "source_msg_id": 12568,
+    "forwarded_msg_id": 2383,
+    "opened_at": "2026-11-20T19:30:34.582674+00:00",
+    "closed_at": "2026-12-04T23:11:41.756770+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
+  },
   "12569": {
     "coin": "LTC",
     "direction": "SHORT",
