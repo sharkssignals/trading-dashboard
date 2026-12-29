@@ -8320,5 +8320,28 @@
     "closed_at": "2026-12-29T03:43:49+00:00",
     "entry_high": 2.106,
     "entry_low": 2.072
+  },
+  "12667": {
+    "coin": "XRP",
+    "direction": "SHORT",
+    "entry_price": 0.7657,
+    "take_profits": [
+      0.7454,
+      0.725,
+      0.6844
+    ],
+    "stop_loss": 0.8064,
+    "leverage": 4,
+    "status": "TP1",
+    "tps_hit": [
+      1
+    ],
+    "pnl_pct": 10.6047,
+    "source_msg_id": 12667,
+    "forwarded_msg_id": 2513,
+    "opened_at": "2026-12-28T20:06:25.064931+00:00",
+    "closed_at": "",
+    "entry_high": 0.7677,
+    "entry_low": 0.7637
   }
 }
