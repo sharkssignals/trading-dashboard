@@ -8305,8 +8305,7 @@
     "seen_msgs": [
       2543,
       2546
-    ],
-    "result_msg_id": 2550
+    ]
   },
   "12659": {
     "coin": "NEAR",
@@ -8353,8 +8352,7 @@
     "opened_at": "2026-12-28T20:06:25.064931+00:00",
     "closed_at": "2026-12-29T18:01:44+00:00",
     "entry_high": 0.7677,
-    "entry_low": 0.7637,
-    "result_msg_id": 2548
+    "entry_low": 0.7637
   },
   "12668": {
     "coin": "FHE",
@@ -8377,8 +8375,7 @@
     "entry_low": 0.7637,
     "seen_msgs": [
       2544
-    ],
-    "result_msg_id": 2551
+    ]
   },
   "12669": {
     "coin": "TRADOOR",
