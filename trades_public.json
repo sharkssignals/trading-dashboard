@@ -2030,7 +2030,7 @@
       0.0227,
       0.0234
     ],
-    "stop_loss": 0.06251,
+    "stop_loss": 62510.0,
     "leverage": 10,
     "status": "SL",
     "tps_hit": [
@@ -5541,7 +5541,7 @@
     "take_profits": [
       0.06901
     ],
-    "stop_loss": 0.07781,
+    "stop_loss": 0.7781,
     "leverage": 10,
     "status": "CLOSED",
     "tps_hit": [
@@ -6414,7 +6414,7 @@
     "direction": "LONG",
     "entry_price": 0.05191,
     "take_profits": [
-      0.0533
+      0.533
     ],
     "stop_loss": 0.04961,
     "leverage": 10,
@@ -6769,7 +6769,7 @@
     "take_profits": [
       0.12048
     ],
-    "stop_loss": 0.09938,
+    "stop_loss": 0.9938,
     "leverage": 5,
     "status": "CANCELLED",
     "tps_hit": [],
@@ -7172,7 +7172,7 @@
     "take_profits": [
       0.5531
     ],
-    "stop_loss": 0.9687699999999999,
+    "stop_loss": 9.6877,
     "leverage": 10,
     "status": "CLOSED",
     "tps_hit": [
@@ -7442,11 +7442,11 @@
     "take_profits": [
       0.01228
     ],
-    "stop_loss": 0.00969,
+    "stop_loss": 0.0969,
     "leverage": 10,
     "status": "SL",
     "tps_hit": [],
-    "pnl_pct": -95.2381,
+    "pnl_pct": 8047.619,
     "source_msg_id": 12524,
     "forwarded_msg_id": 2316,
     "opened_at": "2026-11-13T11:52:01.934229+00:00",
@@ -8290,15 +8290,23 @@
     ],
     "stop_loss": 735.99,
     "leverage": 2,
-    "status": "CANCELLED",
-    "tps_hit": [],
-    "pnl_pct": 0.0,
-    "source_msg_id": 12651,
+    "status": "CLOSED",
+    "tps_hit": [
+      1,
+      2
+    ],
+    "pnl_pct": 8.2379,
+    "source_msg_id": 2505,
     "forwarded_msg_id": 2504,
     "opened_at": "2026-12-26T20:10:47.156017+00:00",
-    "closed_at": "2026-12-27T20:06:22.107612+00:00",
+    "closed_at": "2026-12-29T18:35:59+00:00",
     "entry_high": 824.39,
-    "entry_low": 806.71
+    "entry_low": 806.71,
+    "seen_msgs": [
+      2543,
+      2546
+    ],
+    "result_msg_id": 2550
   },
   "12659": {
     "coin": "NEAR",
@@ -8319,7 +8327,10 @@
     "opened_at": "2026-12-28T08:10:49.736753+00:00",
     "closed_at": "2026-12-29T03:43:49+00:00",
     "entry_high": 2.106,
-    "entry_low": 2.072
+    "entry_low": 2.072,
+    "seen_msgs": [
+      2516
+    ]
   },
   "12667": {
     "coin": "XRP",
@@ -8337,11 +8348,77 @@
       1
     ],
     "pnl_pct": 10.6047,
-    "source_msg_id": 12667,
+    "source_msg_id": 2514,
     "forwarded_msg_id": 2513,
     "opened_at": "2026-12-28T20:06:25.064931+00:00",
-    "closed_at": "",
+    "closed_at": "2026-12-29T18:01:44+00:00",
+    "entry_high": 0.7677,
+    "entry_low": 0.7637,
+    "result_msg_id": 2548
+  },
+  "12668": {
+    "coin": "FHE",
+    "direction": "LONG",
+    "entry_price": 0.7657,
+    "take_profits": 91.5916,
+    "stop_loss": 0.8064,
+    "leverage": 5,
+    "status": "TP2",
+    "tps_hit": [
+      1,
+      2
+    ],
+    "pnl_pct": 91.5916,
+    "source_msg_id": 2524,
+    "forwarded_msg_id": 2545,
+    "opened_at": "2026-12-29T08:25:37+00:00",
+    "closed_at": "2026-12-29T16:10:03+00:00",
+    "entry_high": 0.7677,
+    "entry_low": 0.7637,
+    "seen_msgs": [
+      2544
+    ]
+  },
+  "12669": {
+    "coin": "TRADOOR",
+    "direction": "LONG",
+    "entry_price": 0.7657,
+    "take_profits": 49.1803,
+    "stop_loss": 0.8064,
+    "leverage": 5,
+    "status": "TP1",
+    "tps_hit": [
+      1
+    ],
+    "pnl_pct": 49.1803,
+    "source_msg_id": 2521,
+    "forwarded_msg_id": 2547,
+    "opened_at": "2026-12-29T08:24:44+00:00",
+    "closed_at": "2026-12-29T16:30:06+00:00",
     "entry_high": 0.7677,
     "entry_low": 0.7637
+  },
+  "12670": {
+    "coin": "FIGHT",
+    "direction": "LONG",
+    "entry_price": 0.7657,
+    "take_profits": 65.0439,
+    "stop_loss": 0.8064,
+    "leverage": 5,
+    "status": "CLOSED",
+    "tps_hit": [
+      1
+    ],
+    "pnl_pct": 65.0439,
+    "source_msg_id": 2518,
+    "forwarded_msg_id": 2549,
+    "opened_at": "2026-12-29T08:24:00+00:00",
+    "closed_at": "2026-12-29T18:16:49+00:00",
+    "entry_high": 0.7677,
+    "entry_low": 0.7637,
+    "seen_msgs": [
+      2541,
+      2542
+    ]
   }
 }
