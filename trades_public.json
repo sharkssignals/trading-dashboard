@@ -8431,23 +8431,26 @@
     ],
     "stop_loss": 2.85,
     "leverage": 5,
-    "status": "TP2",
+    "status": "TP3",
     "tps_hit": [
       1,
-      2
+      2,
+      3
     ],
-    "pnl_pct": 98.8617,
+    "pnl_pct": 96.7391,
     "source_msg_id": 2571,
     "forwarded_msg_id": 2560,
     "opened_at": "2026-12-30T15:06:35.100310+00:00",
-    "closed_at": "2026-12-30T15:56:05+00:00",
+    "closed_at": "2026-12-30T16:10:12+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0,
     "result_msg_id": 2592,
     "seen_msgs": [
       2593,
       2594,
-      2595
+      2595,
+      2596,
+      2597
     ]
   }
 }
