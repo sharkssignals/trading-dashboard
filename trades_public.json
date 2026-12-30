@@ -8363,21 +8363,22 @@
     "take_profits": 91.5916,
     "stop_loss": 0.8064,
     "leverage": 5,
-    "status": "TP2",
+    "status": "CLOSED",
     "tps_hit": [
       1,
       2
     ],
-    "pnl_pct": 91.5916,
+    "pnl_pct": 89.1892,
     "source_msg_id": 2524,
     "forwarded_msg_id": 2545,
     "opened_at": "2026-12-29T08:25:37+00:00",
-    "closed_at": "2026-12-29T16:10:03+00:00",
+    "closed_at": "2026-12-30T11:05:52+00:00",
     "entry_high": 0.7677,
     "entry_low": 0.7637,
     "seen_msgs": [
       2544
-    ]
+    ],
+    "result_msg_id": 2551
   },
   "12669": {
     "coin": "TRADOOR",
