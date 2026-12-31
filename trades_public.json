@@ -8431,19 +8431,19 @@
     ],
     "stop_loss": 0.055,
     "leverage": 5,
-    "status": "TP2",
+    "status": "CLOSED",
     "tps_hit": [
       1,
       2
     ],
-    "pnl_pct": 35.2855,
+    "pnl_pct": 34.046,
     "source_msg_id": 2557,
     "forwarded_msg_id": 2552,
     "opened_at": "2026-12-30T15:04:29.206916+00:00",
-    "closed_at": "2026-12-31T04:04:57+00:00",
+    "closed_at": "2026-12-31T16:30:12+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0,
-    "result_msg_id": 2601,
+    "result_msg_id": 2608,
     "seen_msgs": [
       2604
     ]
