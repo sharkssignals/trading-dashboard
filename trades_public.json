@@ -8431,16 +8431,21 @@
     ],
     "stop_loss": 0.055,
     "leverage": 5,
-    "status": "TP1",
-    "tps_hit": [],
-    "pnl_pct": 22.891,
+    "status": "TP2",
+    "tps_hit": [
+      1
+    ],
+    "pnl_pct": 35.2855,
     "source_msg_id": 2557,
     "forwarded_msg_id": 2552,
     "opened_at": "2026-12-30T15:04:29.206916+00:00",
-    "closed_at": "2026-12-31T00:25:53+00:00",
+    "closed_at": "2026-12-31T04:04:57+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0,
-    "result_msg_id": 2601
+    "result_msg_id": 2601,
+    "seen_msgs": [
+      2604
+    ]
   },
   "5072": {
     "coin": "MAGMA",
@@ -8475,5 +8480,27 @@
       2596,
       2597
     ]
+  },
+  "5088": {
+    "coin": "MAGMA",
+    "direction": "SHORT",
+    "entry_price": 7.5,
+    "take_profits": [
+      6.5,
+      5.2,
+      4.0,
+      2.5
+    ],
+    "stop_loss": 8.2,
+    "leverage": 10,
+    "status": "CANCELLED",
+    "tps_hit": [],
+    "pnl_pct": -93.3333,
+    "source_msg_id": 5088,
+    "forwarded_msg_id": 2598,
+    "opened_at": "2026-12-30T20:31:56.778030+00:00",
+    "closed_at": "2026-12-31T03:01:33+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
   }
 }
