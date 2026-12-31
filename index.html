@@ -505,10 +505,12 @@ function renderTradeLog(trades) {
     else if(h>=3) result = '<span class="tag tp3">TP3</span>';
     else if(h>=2) result = '<span class="tag tp2">TP2</span>';
     else if(h>=1) result = '<span class="tag tp1">TP1</span>';
-    else if(t.pnl_pct>=0) result = '<span class="tag win">WIN</span>';
+    else if(t.status==='CANCELLED') result = '<span class="tag trail">CANCELLED</span>';
+    else if(t.pnl_pct>0) result = '<span class="tag win">WIN</span>';
+    else if(t.pnl_pct===0) result = '<span class="tag trail">BE</span>';
     else result = '<span class="tag loss">LOSS</span>';
     const date = t.closed_at ? t.closed_at.slice(0,10) : (t.opened_at ? t.opened_at.slice(0,10) + ' →' : '—');
-    const pnlColor = t.pnl_pct >= 0 ? 'var(--green)' : 'var(--red)';
+    const pnlColor = t.status==='CANCELLED' ? 'var(--text3)' : (t.pnl_pct >= 0 ? 'var(--green)' : 'var(--red)');
     return `<tr>
       <td style="color:var(--white)">${t.coin}/USDT</td><td>${dir}</td><td>${t.leverage}x</td>
       <td>${date}</td><td style="color:${pnlColor};font-family:var(--mono)">${t.pnl_pct>=0?'+':''}${t.pnl_pct.toFixed(2)}%</td><td>${result}</td>
