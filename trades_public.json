@@ -8524,6 +8524,9 @@
     "opened_at": "2026-12-30T20:31:56.778030+00:00",
     "closed_at": "2026-12-31T03:01:33+00:00",
     "entry_high": 0.0,
-    "entry_low": 0.0
+    "entry_low": 0.0,
+    "close_price": 7.5,
+    "exit_price": 7.5,
+    "closed_price": 7.5
   }
 }
