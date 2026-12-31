@@ -8507,6 +8507,31 @@
       2597
     ]
   },
+  "5076": {
+    "coin": "CYPH",
+    "direction": "LONG",
+    "entry_price": 19.1,
+    "take_profits": [
+      22.0,
+      25.0,
+      28.0,
+      34.0
+    ],
+    "stop_loss": 15.5,
+    "leverage": 5,
+    "status": "TP1",
+    "tps_hit": [
+      1
+    ],
+    "pnl_pct": 63.5246,
+    "source_msg_id": 2588,
+    "forwarded_msg_id": 2582,
+    "opened_at": "2026-12-30T15:13:31.961811+00:00",
+    "closed_at": "2026-12-31T14:30:24+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0,
+    "result_msg_id": 2606
+  },
   "5088": {
     "coin": "MAGMA",
     "direction": "SHORT",
