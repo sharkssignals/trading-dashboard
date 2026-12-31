@@ -8518,7 +8518,7 @@
     "leverage": 10,
     "status": "CANCELLED",
     "tps_hit": [],
-    "pnl_pct": -93.3333,
+    "pnl_pct": 0,
     "source_msg_id": 5088,
     "forwarded_msg_id": 2598,
     "opened_at": "2026-12-30T20:31:56.778030+00:00",
