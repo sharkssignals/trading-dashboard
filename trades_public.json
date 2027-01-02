@@ -8408,7 +8408,7 @@
     "take_profits": 49.1803,
     "stop_loss": 0.8064,
     "leverage": 5,
-    "status": "CLOSED",
+    "status": "SL",
     "tps_hit": [
       1
     ],
@@ -8508,18 +8508,18 @@
     ],
     "stop_loss": 781.0,
     "leverage": 5,
-    "status": "TP1",
+    "status": "CLOSED",
     "tps_hit": [
       1
     ],
-    "pnl_pct": 32.3591,
+    "pnl_pct": 22.6514,
     "source_msg_id": 2564,
     "forwarded_msg_id": 2559,
     "opened_at": "2026-12-30T15:06:34.726078+00:00",
-    "closed_at": "2026-12-31T04:52:59+00:00",
+    "closed_at": "2027-01-02T02:50:11+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0,
-    "result_msg_id": 2605
+    "result_msg_id": 2613
   },
   "5072": {
     "coin": "MAGMA",
