@@ -8465,6 +8465,26 @@
       2542
     ]
   },
+  "12672": {
+    "coin": "INIT",
+    "direction": "LONG",
+    "entry_price": 96.62,
+    "take_profits": [],
+    "stop_loss": 91.789,
+    "leverage": 5,
+    "status": "TP1",
+    "tps_hit": [
+      1
+    ],
+    "pnl_pct": 102.7555,
+    "source_msg_id": 2526,
+    "forwarded_msg_id": 703,
+    "opened_at": "2026-12-29T08:26:56+00:00",
+    "closed_at": "2027-01-02T08:53:04+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0,
+    "result_msg_id": 2616
+  },
   "12675": {
     "coin": "BLESS",
     "direction": "LONG",
