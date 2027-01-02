@@ -17,17 +17,28 @@ def export():
     try:
         with open(BOT_TRADES) as f:
             all_trades = json.load(f)
-    except:
+    except Exception:
         print("No trades file found")
         return
 
-    # Filter only closed trades
+    # Filter trades for the dashboard:
+    #  - Fully closed (CLOSED/SL/CANCELLED) require closed_at
+    #  - Partial-TP states (TP1/TP2/TP3) are open trades with locked-in profit;
+    #    show them too (no closed_at required)
     closed = {}
     for k, v in all_trades.items():
-        if v.get("status") in ("CLOSED", "SL", "TP1", "TP2", "TP3") and v.get("closed_at"):
-            # Remove raw_signal to keep file small
-            clean = {key: val for key, val in v.items() if key != "raw_signal"}
-            closed[k] = clean
+        status = v.get("status")
+        if status in ("CLOSED", "SL", "CANCELLED") and v.get("closed_at"):
+            pass
+        elif status in ("TP1", "TP2", "TP3"):
+            pass
+        else:
+            continue
+        clean = {key: val for key, val in v.items() if key != "raw_signal"}
+        # Defensive: frontend does closed_at.slice() — null breaks it. Coerce null to "".
+        if clean.get("closed_at") is None:
+            clean["closed_at"] = ""
+        closed[k] = clean
 
     # Write to dashboard
     with open(PUBLIC_FILE, "w") as f:
