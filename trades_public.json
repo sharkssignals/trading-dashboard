@@ -8519,7 +8519,10 @@
     "closed_at": "2027-01-02T02:50:11+00:00",
     "entry_high": 0.0,
     "entry_low": 0.0,
-    "result_msg_id": 2613
+    "result_msg_id": 2613,
+    "seen_msgs": [
+      2605
+    ]
   },
   "5072": {
     "coin": "MAGMA",
