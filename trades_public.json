@@ -8260,6 +8260,25 @@
     "entry_high": 0.0,
     "entry_low": 0.0
   },
+  "12644": {
+    "coin": "LTC",
+    "direction": "LONG",
+    "entry_price": 42.256,
+    "take_profits": [
+      46.247
+    ],
+    "stop_loss": 37.983,
+    "leverage": 10,
+    "status": "SL",
+    "tps_hit": [],
+    "pnl_pct": -101.1217,
+    "source_msg_id": 12644,
+    "forwarded_msg_id": 2494,
+    "opened_at": "2026-12-22T14:15:50.898556+00:00",
+    "closed_at": "2027-01-02T05:28:33+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0
+  },
   "12646": {
     "coin": "TAO",
     "direction": "LONG",
@@ -8508,9 +8527,10 @@
     ],
     "stop_loss": 781.0,
     "leverage": 5,
-    "status": "CLOSED",
+    "status": "SL",
     "tps_hit": [
-      1
+      1,
+      2
     ],
     "pnl_pct": 22.6514,
     "source_msg_id": 2564,
@@ -8571,7 +8591,9 @@
     "stop_loss": 2.03,
     "leverage": 5,
     "status": "TP1",
-    "tps_hit": [],
+    "tps_hit": [
+      1
+    ],
     "pnl_pct": 47.8896,
     "source_msg_id": 2573,
     "forwarded_msg_id": 2566,
@@ -8633,5 +8655,32 @@
     "close_price": 7.5,
     "exit_price": 7.5,
     "closed_price": 7.5
+  },
+  "12677": {
+    "coin": "LTC",
+    "direction": "LONG",
+    "entry_price": 96.62,
+    "take_profits": [
+      97.828,
+      99.036,
+      101.451
+    ],
+    "stop_loss": 91.789,
+    "leverage": 10,
+    "status": "SL",
+    "tps_hit": [
+      1
+    ],
+    "pnl_pct": -101.2778,
+    "source_msg_id": 2495,
+    "forwarded_msg_id": 703,
+    "opened_at": "2026-12-22T14:15:51+00:00",
+    "closed_at": "2027-01-02T05:28:33+00:00",
+    "entry_high": 0.0,
+    "entry_low": 0.0,
+    "result_msg_id": 2614,
+    "seen_msgs": [
+      2614
+    ]
   }
 }
