@@ -8408,17 +8408,20 @@
     "take_profits": 49.1803,
     "stop_loss": 0.8064,
     "leverage": 5,
-    "status": "TP1",
+    "status": "CLOSED",
     "tps_hit": [
       1
     ],
-    "pnl_pct": 49.1803,
+    "pnl_pct": 34.4262,
     "source_msg_id": 2521,
     "forwarded_msg_id": 2547,
     "opened_at": "2026-12-29T08:24:44+00:00",
-    "closed_at": "2026-12-29T16:30:06+00:00",
+    "closed_at": "2027-01-02T00:26:02+00:00",
     "entry_high": 0.7677,
-    "entry_low": 0.7637
+    "entry_low": 0.7637,
+    "seen_msgs": [
+      2612
+    ]
   },
   "12670": {
     "coin": "FIGHT",
